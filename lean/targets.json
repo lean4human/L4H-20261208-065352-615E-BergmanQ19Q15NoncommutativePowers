@@ -9,5 +9,33 @@
   "harness_revision": "e23bd358a985e46c85333ec5d51cdba90b7c58e2",
   "repository": "lean4human/L4H-20261208-065352-615E-BergmanQ19Q15NoncommutativePowers",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Let $S$ be a semigroup with a two-sided absorbing zero $0_S$, let $F$ be a field of characteristic zero, and let $X\\subseteq S$ be finite. Fix $n\\ge 1$. Suppose that the map $s\\mapsto s^n$ is injective on $X$ and that $s^n\\ne 0_S$ for every $s\\in X\\setminus\\{0_S\\}$.\n\nWrite $F_0S$ for the contracted semigroup algebra of $S$ over $F$. Let $\\delta(s)$ denote the basis vector for $s\\ne 0_S$, and let $\\delta(0_S)=0$. The multiplication is determined bilinearly by $\\delta(s)\\delta(t)=\\delta(st)$.\n\nMust every $u\\in\\operatorname{span}_F\\{\\delta(s)\\mid s\\in X\\}$ with $u\\ne 0$ satisfy $u^n\\ne 0$ in $F_0S$?",
+          "title": "Bergman’s Question 19 on Contracted Semigroup Powers Without Commutativity (Question 15 Branch)",
+          "value": "The question asks whether control of the individual powers of selected basis elements extends to their linear span. Mixed terms in powers of linear combinations can cancel even when the basis-element powers are distinct and nonzero."
+        },
+        "zh": {
+          "statement": "设 $S$ 为具有双侧吸收零元 $0_S$ 的半群，$F$ 为特征零域，$X\\subseteq S$ 为有限子集。取正整数 $n$。假设映射 $s\\mapsto s^n$ 在 $X$ 上是单射，并且对每个 $s\\in X\\setminus\\{0_S\\}$ 都有 $s^n\\ne 0_S$。\n\n记 $F_0S$ 为 $S$ 在 $F$ 上的缩减半群代数。对 $s\\ne 0_S$，以 $\\delta(s)$ 表示对应的基向量，并令 $\\delta(0_S)=0$。乘法由 $\\delta(s)\\delta(t)=\\delta(st)$ 双线性延拓得到。\n\n对每个 $u\\in\\operatorname{span}_F\\{\\delta(s)\\mid s\\in X\\}$ 且 $u\\ne 0$，在 $F_0S$ 中是否必有 $u^n\\ne 0$？",
+          "title": "Bergman 第 19 问中缩减半群代数幂的非交换推广（第 15 问分支）",
+          "value": "此问考察对所选基元素各自的幂所施加的限制，能否控制它们张成的空间。即使这些基元素的幂互异且非零，线性组合求幂时出现的混合项仍可能造成抵消。"
+        }
+      },
+      "source": {
+        "authors": [
+          "George M. Bergman"
+        ],
+        "locator": "§4, Question 19, printed p. 8 (PDF p. 8), dropping commutativity from Question 15 on p. 6. The contracted algebra is defined in §3, p. 4.",
+        "path": "README.md",
+        "prior_credit": "George M. Bergman posed this branch of Question 19 and used degree truncation in Example 12. Almeida, Margolis, Steinberg and Volkov gave the square-zero identity for differences of idempotents in a common Green L- or R-class in the proof of Proposition 3.4 of their 2007 preprint. TrureTuring’s right_zero_family constructs the truncated right-zero family and proves cancellation in its contracted semigroup algebra for every field and every exponent n ≥ 2. The rational case n = 2 supplies a strictly noncommutative five-element counterexample to this question.",
+        "revision": "8a882ea15c43483b310fa5f0e70b8d5fa8552c01",
+        "sha256": "3ae9847752fff5e1faee2558d3ac78f20999ca5ae2ef9562b6b3d88a800fdf42"
+      },
+      "state": "preparing",
+      "target_digest": "99b916b0453d6d1ca34c5e2ce5e385bdced5b4d2d1e2d35fa1b10eeeb36cbec4"
+    }
+  }
 }
