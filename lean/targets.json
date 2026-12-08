@@ -24,6 +24,30 @@
           "value": "此问考察对所选基元素各自的幂所施加的限制，能否控制它们张成的空间。即使这些基元素的幂互异且非零，线性组合求幂时出现的混合项仍可能造成抵消。"
         }
       },
+      "review": {
+        "boundary_cases": "Index k = 0 gives the first power. The empty set has zero span. If X contains the absorbing zero, its image contributes zero to the span and injectivity still applies to the whole set. No multiplicative identity is required.",
+        "correspondence": {
+          "conclusion": "For every nonzero vector w in the F-linear span of the basis images of X, the same positive power of w in the contracted algebra is nonzero.",
+          "correspondence": "The frozen English manuscript, published Chinese rendering and Lean target agree on the two power hypotheses, the exponent and its conclusion in the contracted algebra.",
+          "definitions": "The algebra is the finite-support vector space on the nonzero elements of S. Its basis map sends the absorbing zero to the zero vector. Extending the ordered product of basis elements bilinearly gives the multiplication of the contracted semigroup algebra in §3, p. 4. Associativity follows from the semigroup law on basis elements and bilinearity.",
+          "hypotheses": "S is an associative semigroup with a two-sided absorbing zero and F is a field of characteristic zero. The subset X is finite. Injectivity holds on all of X. The nonzero-image condition applies to members of X different from the absorbing zero. The natural index k represents exponent k + 1, covering all positive exponents.",
+          "reviewer": "site-review-ko9AZngqJFNKpDLgWjiQMDPwhjcWBPEdvDz74n2PHK8",
+          "scope": "This is the Question 15 branch about dropping commutativity. Question 19 assigns field changes to other questions. The formal target uses ordinary Type carriers, and the finite rational witness refutes the universe-unrestricted mathematical claim.",
+          "source_statement": "Bergman, Thoughts on Eggert’s Conjecture, arXiv:1206.0326v2 §4 Question 19 (p. 8), applied to Question 15 (p. 6). The positive proposition drops commutativity while keeping associativity, the absorbing zero and the characteristic-zero field. The same branch occurs in v1 (p. 7), and in the author’s final typeset copy (p. 10)."
+        },
+        "dependencies": "Mathlib Finsupp, linear extension and submodule span provide the target definitions. The independent disproof uses D5.S0.Certificates.Algebra.BergmanNoncommutativeSemigroup.right_zero_family at 6a75e45ffa17e072af804ba14016546336421869.",
+        "domains": "Associative semigroups with absorbing zero, characteristic-zero fields, finite subsets, positive exponents and elements of the contracted span.",
+        "evidence": {
+          "audit_sha256": "f98abd8552849692ec7d014d39f054af98134d150f977e856338be0ec0eecd78",
+          "owner_pull_request": 1,
+          "proposal_sha256": "61729d676bedbaac614e990eed5a49d62b9f5f56889f2c68db019a00296b0099"
+        },
+        "nonvacuity": "At exponent 2 over ℚ, the five-element associative RightZero 2 has two degree-one generators with distinct nonzero squares. Their ordered mixed products are different and the difference of their basis vectors is a nonzero span element with square zero.",
+        "preparer": "site-publication-8a882ea15c43483b310fa5f0e70b8d5fa8552c01",
+        "reviewer": "site-review-ko9AZngqJFNKpDLgWjiQMDPwhjcWBPEdvDz74n2PHK8",
+        "source_sha256": "3ae9847752fff5e1faee2558d3ac78f20999ca5ae2ef9562b6b3d88a800fdf42",
+        "target_digest": "99b916b0453d6d1ca34c5e2ce5e385bdced5b4d2d1e2d35fa1b10eeeb36cbec4"
+      },
       "source": {
         "authors": [
           "George M. Bergman"
@@ -34,7 +58,7 @@
         "revision": "8a882ea15c43483b310fa5f0e70b8d5fa8552c01",
         "sha256": "3ae9847752fff5e1faee2558d3ac78f20999ca5ae2ef9562b6b3d88a800fdf42"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "99b916b0453d6d1ca34c5e2ce5e385bdced5b4d2d1e2d35fa1b10eeeb36cbec4"
     }
   }
