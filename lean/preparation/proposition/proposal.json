@@ -1,0 +1,93 @@
+{
+  "clauses": [
+    {
+      "excerpt": "Let $S$ be a semigroup with a two-sided absorbing zero $0_S$, let $F$ be a field of characteristic zero, and let $X\\subseteq S$ be finite.",
+      "id": "semigroup-field-and-finite-set",
+      "lean_fragment": "∀ (S : Type) [SemigroupWithZero S] (F : Type) [Field F] [CharZero F]\n    (X : Set S), X.Finite",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "Fix $n\\ge 1$. Suppose that the map $s\\mapsto s^n$ is injective on $X$ and that $s^n\\ne 0_S$ for every $s\\in X\\setminus\\{0_S\\}$.",
+      "id": "positive-exponent-and-injectivity",
+      "lean_fragment": "∀ k : ℕ,\n      Set.InjOn (fun s => bergmanQ19Q15PositivePower s k) X →\n      (∀ s ∈ X, s ≠ 0 → bergmanQ19Q15PositivePower s k ≠ 0)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "Write $F_0S$ for the contracted semigroup algebra of $S$ over $F$. Let $\\delta(s)$ denote the basis vector for $s\\ne 0_S$, and let $\\delta(0_S)=0$. The multiplication is determined bilinearly by $\\delta(s)\\delta(t)=\\delta(st)$.",
+      "id": "contracted-algebra",
+      "lean_fragment": "bergmanQ19Q15Delta F S (s.val * t.val)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "Must every $u\\in\\operatorname{span}_F\\{\\delta(s)\\mid s\\in X\\}$ with $u\\ne 0$ satisfy $u^n\\ne 0$ in $F_0S$?",
+      "id": "nonvanishing-in-the-span",
+      "lean_fragment": "∀ w ∈ Submodule.span F (bergmanQ19Q15Delta F S '' X),\n        w ≠ 0 → bergmanQ19Q15PositivePower w k ≠ 0",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-8a882ea15c43483b310fa5f0e70b8d5fa8552c01",
+  "reading": {
+    "en": {
+      "contribution": "The frozen target states the affirmative proposition for associative semigroups with zero. In the degree-truncated right-zero construction, the individual squares remain distinct and the mixed terms cancel in the square of a difference.",
+      "credit": "George M. Bergman posed the question in 2012. Almeida, Margolis, Steinberg and Volkov’s Proposition 3.4 proof (2007 preprint, p. 11) gives the prior square-zero identity for differences of idempotents in a common Green L- or R-class. TrureTuring’s Theorem 1.9 establishes the degree-truncated right-zero family. Bergman’s 2026 author addendum links a counterexample to the commutative Question 15, which also negates the unrestricted universal assertion. The submitted disproof uses a strictly noncommutative witness.",
+      "motivation": "Bergman asks whether the implication from distinct nonzero powers of selected elements to nonvanishing powers on their linear span survives dropping commutativity.",
+      "statement": "Let $S$ be a semigroup with a two-sided absorbing zero $0_S$, let $F$ be a field of characteristic zero, and let $X\\subseteq S$ be finite. Fix $n\\ge 1$. Suppose that the map $s\\mapsto s^n$ is injective on $X$ and that $s^n\\ne 0_S$ for every $s\\in X\\setminus\\{0_S\\}$.\n\nWrite $F_0S$ for the contracted semigroup algebra of $S$ over $F$. Let $\\delta(s)$ denote the basis vector for $s\\ne 0_S$, and let $\\delta(0_S)=0$. The multiplication is determined bilinearly by $\\delta(s)\\delta(t)=\\delta(st)$.\n\nMust every $u\\in\\operatorname{span}_F\\{\\delta(s)\\mid s\\in X\\}$ with $u\\ne 0$ satisfy $u^n\\ne 0$ in $F_0S$?",
+      "title": "Bergman’s Question 19 on Contracted Semigroup Powers Without Commutativity (Question 15 Branch)"
+    },
+    "zh": {
+      "contribution": "冻结题面将问题写为带吸收零元的结合半群上的肯定命题。次数截断的右零半群中，生成元的平方互异，基向量之差的平方因混合项抵消而为零。",
+      "credit": "George M. Bergman 于 2012 年提出此问。Almeida、Margolis、Steinberg 和 Volkov 在 2007 年预印本命题 3.4 的证明中给出相关的平方为零恒等式。TrureTuring 的定理 1.9 证明次数截断的右零族。Bergman 的 2026 年附记链接了交换版第 15 问的反例。本题形式化使用严格非交换的见证。",
+      "motivation": "Bergman 问去掉交换性后，所选半群元素的幂互异且非零是否仍能保证其线性张成空间中的非零向量具有非零的同次幂。",
+      "statement": "设 $S$ 为具有双侧吸收零元 $0_S$ 的半群，$F$ 为特征零域，$X\\subseteq S$ 为有限子集。取正整数 $n$。假设映射 $s\\mapsto s^n$ 在 $X$ 上是单射，并且对每个 $s\\in X\\setminus\\{0_S\\}$ 都有 $s^n\\ne 0_S$。\n\n记 $F_0S$ 为 $S$ 在 $F$ 上的缩减半群代数。对 $s\\ne 0_S$，以 $\\delta(s)$ 表示对应的基向量，并令 $\\delta(0_S)=0$。乘法由 $\\delta(s)\\delta(t)=\\delta(st)$ 双线性延拓得到。\n\n对每个 $u\\in\\operatorname{span}_F\\{\\delta(s)\\mid s\\in X\\}$ 且 $u\\ne 0$，在 $F_0S$ 中是否必有 $u^n\\ne 0$？",
+      "title": "Bergman 第 19 问中缩减半群代数幂的非交换推广（第 15 问分支）"
+    }
+  },
+  "repository": "lean4human/L4H-20261208-065352-615E-BergmanQ19Q15NoncommutativePowers",
+  "review_scope": {
+    "boundary_cases": "Index k = 0 gives the first power. The empty set has zero span. If X contains the absorbing zero, its image contributes zero to the span and injectivity still applies to the whole set. No multiplicative identity is required.",
+    "correspondence": {
+      "conclusion": "For every nonzero vector w in the F-linear span of the basis images of X, the same positive power of w in the contracted algebra is nonzero.",
+      "correspondence": "The frozen English manuscript, published Chinese rendering and Lean target agree on the two power hypotheses, the exponent and its conclusion in the contracted algebra.",
+      "definitions": "The algebra is the finite-support vector space on the nonzero elements of S. Its basis map sends the absorbing zero to the zero vector. Extending the ordered product of basis elements bilinearly gives the multiplication of the contracted semigroup algebra in §3, p. 4. Associativity follows from the semigroup law on basis elements and bilinearity.",
+      "hypotheses": "S is an associative semigroup with a two-sided absorbing zero and F is a field of characteristic zero. The subset X is finite. Injectivity holds on all of X. The nonzero-image condition applies to members of X different from the absorbing zero. The natural index k represents exponent k + 1, covering all positive exponents.",
+      "reviewer": "site-review-ko9AZngqJFNKpDLgWjiQMDPwhjcWBPEdvDz74n2PHK8",
+      "scope": "This is the Question 15 branch about dropping commutativity. Question 19 assigns field changes to other questions. The formal target uses ordinary Type carriers, and the finite rational witness refutes the universe-unrestricted mathematical claim.",
+      "source_statement": "Bergman, Thoughts on Eggert’s Conjecture, arXiv:1206.0326v2 §4 Question 19 (p. 8), applied to Question 15 (p. 6). The positive proposition drops commutativity while keeping associativity, the absorbing zero and the characteristic-zero field. The same branch occurs in v1 (p. 7), and in the author’s final typeset copy (p. 10)."
+    },
+    "dependencies": "Mathlib Finsupp, linear extension and submodule span provide the target definitions. The independent disproof uses D5.S0.Certificates.Algebra.BergmanNoncommutativeSemigroup.right_zero_family at 6a75e45ffa17e072af804ba14016546336421869.",
+    "domains": "Associative semigroups with absorbing zero, characteristic-zero fields, finite subsets, positive exponents and elements of the contracted span.",
+    "nonvacuity": "At exponent 2 over ℚ, the five-element associative RightZero 2 has two degree-one generators with distinct nonzero squares. Their ordered mixed products are different and the difference of their basis vectors is a nonzero span element with square zero.",
+    "preparer": "site-publication-8a882ea15c43483b310fa5f0e70b8d5fa8552c01",
+    "reviewer": "site-review-ko9AZngqJFNKpDLgWjiQMDPwhjcWBPEdvDz74n2PHK8",
+    "source_sha256": "3ae9847752fff5e1faee2558d3ac78f20999ca5ae2ef9562b6b3d88a800fdf42",
+    "target_digest": "99b916b0453d6d1ca34c5e2ce5e385bdced5b4d2d1e2d35fa1b10eeeb36cbec4"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "George M. Bergman"
+    ],
+    "locator": "§4, Question 19, printed p. 8 (PDF p. 8), dropping commutativity from Question 15 on p. 6. The contracted algebra is defined in §3, p. 4.",
+    "path": "README.md",
+    "prior_credit": "George M. Bergman posed this branch of Question 19 and used degree truncation in Example 12. Almeida, Margolis, Steinberg and Volkov gave the square-zero identity for differences of idempotents in a common Green L- or R-class in the proof of Proposition 3.4 of their 2007 preprint. TrureTuring’s right_zero_family constructs the truncated right-zero family and proves cancellation in its contracted semigroup algebra for every field and every exponent n ≥ 2. The rational case n = 2 supplies a strictly noncommutative five-element counterexample to this question.",
+    "revision": "8a882ea15c43483b310fa5f0e70b8d5fa8552c01",
+    "sha256": "3ae9847752fff5e1faee2558d3ac78f20999ca5ae2ef9562b6b3d88a800fdf42"
+  },
+  "source_digest": "3ae9847752fff5e1faee2558d3ac78f20999ca5ae2ef9562b6b3d88a800fdf42",
+  "sources": {
+    "README.md": {
+      "sha256": "3ae9847752fff5e1faee2558d3ac78f20999ca5ae2ef9562b6b3d88a800fdf42"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.LinearAlgebra.Finsupp.LSum\nimport Mathlib.LinearAlgebra.Finsupp.Span\n\n/-- The vector space with basis the nonzero elements of the semigroup. -/\nabbrev BergmanQ19Q15Contracted (F S : Type*) [Zero F] [Zero S] :=\n  {s : S // s ≠ 0} →₀ F\n\n/-- The absorbing zero of the semigroup is represented by the zero vector. -/\nnoncomputable def bergmanQ19Q15Delta (F S : Type*) [Field F] [Zero S] (s : S) :\n    BergmanQ19Q15Contracted F S := by\n  classical\n  exact if h : s = 0 then 0 else Finsupp.single ⟨s, h⟩ 1\n\n/-- Extend the ordered products of basis elements bilinearly. -/\nnoncomputable def bergmanQ19Q15Product (F S : Type*) [Field F] [Zero S] [Mul S] :\n    BergmanQ19Q15Contracted F S →ₗ[F]\n      BergmanQ19Q15Contracted F S →ₗ[F] BergmanQ19Q15Contracted F S :=\n  Finsupp.llift (S := F) (R := F) (X := {s : S // s ≠ 0})\n    (M := BergmanQ19Q15Contracted F S →ₗ[F] BergmanQ19Q15Contracted F S) (fun s =>\n      Finsupp.llift (S := F) (R := F) (X := {s : S // s ≠ 0})\n        (M := BergmanQ19Q15Contracted F S) (fun t =>\n          bergmanQ19Q15Delta F S (s.val * t.val)))\n\n/-- Index `k` denotes the positive power with exponent `k + 1`. -/\ndef bergmanQ19Q15PositivePower {A : Type*} [Mul A] (a : A) : ℕ → A\n  | 0 => a\n  | k + 1 => bergmanQ19Q15PositivePower a k * a\n\n/-- The affirmative proposition for the Question 15 branch of Bergman's Question 19. -/\ndef wishpool_target_prop : Prop :=\n  ∀ (S : Type) [SemigroupWithZero S] (F : Type) [Field F] [CharZero F]\n    (X : Set S), X.Finite →\n    ∀ k : ℕ,\n      Set.InjOn (fun s => bergmanQ19Q15PositivePower s k) X →\n      (∀ s ∈ X, s ≠ 0 → bergmanQ19Q15PositivePower s k ≠ 0) →\n      letI : Mul (BergmanQ19Q15Contracted F S) := ⟨fun f g => bergmanQ19Q15Product F S f g⟩\n      ∀ w ∈ Submodule.span F (bergmanQ19Q15Delta F S '' X),\n        w ≠ 0 → bergmanQ19Q15PositivePower w k ≠ 0\n",
+    "state": "preparing",
+    "target_digest": "99b916b0453d6d1ca34c5e2ce5e385bdced5b4d2d1e2d35fa1b10eeeb36cbec4"
+  },
+  "target_id": "proposition"
+}

@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Index k = 0 gives the first power. The empty set has zero span. If X contains the absorbing zero, its image contributes zero to the span and injectivity still applies to the whole set. No multiplicative identity is required.",
+      "clause": "semigroup-field-and-finite-set",
+      "conclusion": "For every nonzero vector w in the F-linear span of the basis images of X, the same positive power of w in the contracted algebra is nonzero.",
+      "definitions": "SemigroupWithZero supplies associativity and both absorbing laws. Field and CharZero encode exactly characteristic-zero fields.",
+      "dependencies": "Mathlib Finsupp, linear extension and submodule span provide the target definitions. The independent disproof uses D5.S0.Certificates.Algebra.BergmanNoncommutativeSemigroup.right_zero_family at 6a75e45ffa17e072af804ba14016546336421869.",
+      "hypotheses": "S is an associative semigroup with a two-sided absorbing zero and F is a field of characteristic zero. The subset X is finite. Injectivity holds on all of X. The nonzero-image condition applies to members of X different from the absorbing zero. The natural index k represents exponent k + 1, covering all positive exponents.",
+      "nonvacuity": "At exponent 2 over ℚ, the five-element associative RightZero 2 has two degree-one generators with distinct nonzero squares. Their ordered mixed products are different and the difference of their basis vectors is a nonzero span element with square zero.",
+      "quantifiers": "S, F and X are universally quantified. S and F use Lean Type and X may be any finite subset of S.",
+      "scope_and_credit": "George M. Bergman posed the question in 2012. Almeida, Margolis, Steinberg and Volkov’s Proposition 3.4 proof (2007 preprint, p. 11) gives the prior square-zero identity for differences of idempotents in a common Green L- or R-class. TrureTuring’s Theorem 1.9 establishes the degree-truncated right-zero family. Bergman’s 2026 author addendum links a counterexample to the commutative Question 15, which also negates the unrestricted universal assertion. The submitted disproof uses a strictly noncommutative witness.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Index k = 0 gives the first power. The empty set has zero span. If X contains the absorbing zero, its image contributes zero to the span and injectivity still applies to the whole set. No multiplicative identity is required.",
+      "clause": "positive-exponent-and-injectivity",
+      "conclusion": "For every nonzero vector w in the F-linear span of the basis images of X, the same positive power of w in the contracted algebra is nonzero.",
+      "definitions": "Set.InjOn compares all pairs in X. The second hypothesis separately excludes zero outputs from nonzero inputs.",
+      "dependencies": "Mathlib Finsupp, linear extension and submodule span provide the target definitions. The independent disproof uses D5.S0.Certificates.Algebra.BergmanNoncommutativeSemigroup.right_zero_family at 6a75e45ffa17e072af804ba14016546336421869.",
+      "hypotheses": "S is an associative semigroup with a two-sided absorbing zero and F is a field of characteristic zero. The subset X is finite. Injectivity holds on all of X. The nonzero-image condition applies to members of X different from the absorbing zero. The natural index k represents exponent k + 1, covering all positive exponents.",
+      "nonvacuity": "At exponent 2 over ℚ, the five-element associative RightZero 2 has two degree-one generators with distinct nonzero squares. Their ordered mixed products are different and the difference of their basis vectors is a nonzero span element with square zero.",
+      "quantifiers": "For every k : ℕ, use the exponent k + 1 and apply the two hypotheses to X.",
+      "scope_and_credit": "George M. Bergman posed the question in 2012. Almeida, Margolis, Steinberg and Volkov’s Proposition 3.4 proof (2007 preprint, p. 11) gives the prior square-zero identity for differences of idempotents in a common Green L- or R-class. TrureTuring’s Theorem 1.9 establishes the degree-truncated right-zero family. Bergman’s 2026 author addendum links a counterexample to the commutative Question 15, which also negates the unrestricted universal assertion. The submitted disproof uses a strictly noncommutative witness.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Index k = 0 gives the first power. The empty set has zero span. If X contains the absorbing zero, its image contributes zero to the span and injectivity still applies to the whole set. No multiplicative identity is required.",
+      "clause": "contracted-algebra",
+      "conclusion": "For every nonzero vector w in the F-linear span of the basis images of X, the same positive power of w in the contracted algebra is nonzero.",
+      "definitions": "The ordered basis-product formula is extended linearly in each argument by two Finsupp.llift applications.",
+      "dependencies": "Mathlib Finsupp, linear extension and submodule span provide the target definitions. The independent disproof uses D5.S0.Certificates.Algebra.BergmanNoncommutativeSemigroup.right_zero_family at 6a75e45ffa17e072af804ba14016546336421869.",
+      "hypotheses": "S is an associative semigroup with a two-sided absorbing zero and F is a field of characteristic zero. The subset X is finite. Injectivity holds on all of X. The nonzero-image condition applies to members of X different from the absorbing zero. The natural index k represents exponent k + 1, covering all positive exponents.",
+      "nonvacuity": "At exponent 2 over ℚ, the five-element associative RightZero 2 has two degree-one generators with distinct nonzero squares. Their ordered mixed products are different and the difference of their basis vectors is a nonzero span element with square zero.",
+      "quantifiers": "For each S and F, the algebra has a basis indexed by every nonzero element of S.",
+      "scope_and_credit": "George M. Bergman posed the question in 2012. Almeida, Margolis, Steinberg and Volkov’s Proposition 3.4 proof (2007 preprint, p. 11) gives the prior square-zero identity for differences of idempotents in a common Green L- or R-class. TrureTuring’s Theorem 1.9 establishes the degree-truncated right-zero family. Bergman’s 2026 author addendum links a counterexample to the commutative Question 15, which also negates the unrestricted universal assertion. The submitted disproof uses a strictly noncommutative witness.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Index k = 0 gives the first power. The empty set has zero span. If X contains the absorbing zero, its image contributes zero to the span and injectivity still applies to the whole set. No multiplicative identity is required.",
+      "clause": "nonvanishing-in-the-span",
+      "conclusion": "For every nonzero vector w in the F-linear span of the basis images of X, the same positive power of w in the contracted algebra is nonzero.",
+      "definitions": "Submodule.span of the image of X implements F X and the local multiplication is the contracted product.",
+      "dependencies": "Mathlib Finsupp, linear extension and submodule span provide the target definitions. The independent disproof uses D5.S0.Certificates.Algebra.BergmanNoncommutativeSemigroup.right_zero_family at 6a75e45ffa17e072af804ba14016546336421869.",
+      "hypotheses": "S is an associative semigroup with a two-sided absorbing zero and F is a field of characteristic zero. The subset X is finite. Injectivity holds on all of X. The nonzero-image condition applies to members of X different from the absorbing zero. The natural index k represents exponent k + 1, covering all positive exponents.",
+      "nonvacuity": "At exponent 2 over ℚ, the five-element associative RightZero 2 has two degree-one generators with distinct nonzero squares. Their ordered mixed products are different and the difference of their basis vectors is a nonzero span element with square zero.",
+      "quantifiers": "For every vector in the F-linear span, assume it is nonzero before concluding its k + 1 power is nonzero.",
+      "scope_and_credit": "George M. Bergman posed the question in 2012. Almeida, Margolis, Steinberg and Volkov’s Proposition 3.4 proof (2007 preprint, p. 11) gives the prior square-zero identity for differences of idempotents in a common Green L- or R-class. TrureTuring’s Theorem 1.9 establishes the degree-truncated right-zero family. Bergman’s 2026 author addendum links a counterexample to the commutative Question 15, which also negates the unrestricted universal assertion. The submitted disproof uses a strictly noncommutative witness.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "61729d676bedbaac614e990eed5a49d62b9f5f56889f2c68db019a00296b0099",
+  "repository": "lean4human/L4H-20261208-065352-615E-BergmanQ19Q15NoncommutativePowers",
+  "reviewer_operation": "site-review-ko9AZngqJFNKpDLgWjiQMDPwhjcWBPEdvDz74n2PHK8",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Bergman, Thoughts on Eggert’s Conjecture, arXiv:1206.0326v2 §4 Question 19 (p. 8), applied to Question 15 (p. 6). The positive proposition drops commutativity while keeping associativity, the absorbing zero and the characteristic-zero field. The same branch occurs in v1 (p. 7), and in the author’s final typeset copy (p. 10). The entire Question 15 hypothesis and conclusion survive deleting the one commutativity assumption. The algebra is the finite-support vector space on the nonzero elements of S. Its basis map sends the absorbing zero to the zero vector. Extending the ordered product of basis elements bilinearly gives the multiplication of the contracted semigroup algebra in §3, p. 4. Associativity follows from the semigroup law on basis elements and bilinearity. S is an associative semigroup with a two-sided absorbing zero and F is a field of characteristic zero. The subset X is finite. Injectivity holds on all of X. The nonzero-image condition applies to members of X different from the absorbing zero. The natural index k represents exponent k + 1, covering all positive exponents. For every nonzero vector w in the F-linear span of the basis images of X, the same positive power of w in the contracted algebra is nonzero. The p. 6 positive-characteristic example and the p. 8 nonassociative example concern separate assumptions. The frozen registration preserves the question as posed.",
+  "source_digest": "3ae9847752fff5e1faee2558d3ac78f20999ca5ae2ef9562b6b3d88a800fdf42",
+  "target_id": "proposition"
+}
